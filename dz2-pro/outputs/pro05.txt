@@ -1,0 +1,34 @@
+== строка в publish.sh
+7:PASSWORD="${ART_PASSWORD:?Задайте переменную ART_PASSWORD}"   # pro05: пароль только из окружения, в файле его нет
+== запуск без переменной
+./publish.sh: line 7: ART_PASSWORD: Задайте переменную ART_PASSWORD
+код выхода: 1
+== запуск с export ART_PASSWORD
+Опубликовано: myapp-local/myapp/1.2.0/myapp-1.2.0.tar.gz
+Проверка: скачал обратно, sha256 совпадает (74e00f27f8483e40578e26d9eb07fe5aaf2a62a9f87581a8b7b93bcf2b1b1ea8)
+== curl -n
+[ {
+  "key" : "example-repo-local",
+  "description" : "Example artifactory repository",
+  "type" : "LOCAL",
+  "url" : "http://localhost:8081/artifactory/example-repo-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-dev-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://localhost:8081/artifactory/myapp-dev-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://localhost:8081/artifactory/myapp-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-prod-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://localhost:8081/artifactory/myapp-prod-local",
+  "packageType" : "Generic"
+} ]

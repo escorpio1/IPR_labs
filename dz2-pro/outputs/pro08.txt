@@ -1,0 +1,8 @@
+== публикую 1.2.0 в dev
+    "sha256" : "74e00f27f8483e40578e26d9eb07fe5aaf2a62a9f87581a8b7b93bcf2b1b1ea8"
+  },
+== промоушн в prod
+dev:          74e00f27f8483e40578e26d9eb07fe5aaf2a62a9f87581a8b7b93bcf2b1b1ea8
+prod:         74e00f27f8483e40578e26d9eb07fe5aaf2a62a9f87581a8b7b93bcf2b1b1ea8
+promo.tar.gz: 74e00f27f8483e40578e26d9eb07fe5aaf2a62a9f87581a8b7b93bcf2b1b1ea8
+Суммы совпали, в prod лежит тот же файл, что в dev
