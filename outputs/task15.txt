@@ -1,0 +1,66 @@
+== все файлы myapp
+
+{
+"results" : [ {
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.0",
+  "name" : "myapp-1.0.0.tar.gz",
+  "type" : "file",
+  "size" : 209,
+  "created" : "2026-12-14T12:09:03.729Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-14T12:09:03.729Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-14T12:09:03.941Z"
+},{
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.1",
+  "name" : "myapp-1.0.1.tar.gz",
+  "type" : "file",
+  "size" : 218,
+  "created" : "2026-12-14T12:12:37.792Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-14T12:12:37.792Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-14T12:12:37.834Z"
+},{
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.1-checked",
+  "name" : "myapp-1.0.1.tar.gz",
+  "type" : "file",
+  "size" : 218,
+  "created" : "2026-12-14T12:13:58.498Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-14T12:13:58.498Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-14T12:13:58.514Z"
+} ],
+"range" : {
+  "start_pos" : 0,
+  "end_pos" : 3,
+  "total" : 3
+}
+}
+
+== только 1.0.0
+
+{
+"results" : [ {
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.0",
+  "name" : "myapp-1.0.0.tar.gz",
+  "type" : "file",
+  "size" : 209,
+  "created" : "2026-12-14T12:09:03.729Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-14T12:09:03.729Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-14T12:09:03.941Z"
+} ],
+"range" : {
+  "start_pos" : 0,
+  "end_pos" : 1,
+  "total" : 1
+}
+}
+

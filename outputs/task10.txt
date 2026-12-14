@@ -1,0 +1,9 @@
+моя сумма:
+932af99e2cd1d0aaa0b604601f8b95f368c5f79e3fb4ac0183f13362f1295fe9  myapp-1.0.0.tar.gz
+сумма в artifactory:
+    "sha256" : "932af99e2cd1d0aaa0b604601f8b95f368c5f79e3fb4ac0183f13362f1295fe9"
+    "sha256" : "932af99e2cd1d0aaa0b604601f8b95f368c5f79e3fb4ac0183f13362f1295fe9"
+после подмены:
+5687d441839f8c9ae6b31d4a1cef07c1f4e6cf2f55d050bbe8f0a164ac1e08ce  myapp-1.0.0.tar.gz
+скачал заново:
+932af99e2cd1d0aaa0b604601f8b95f368c5f79e3fb4ac0183f13362f1295fe9  myapp-1.0.0.tar.gz

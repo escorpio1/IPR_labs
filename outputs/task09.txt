@@ -1,0 +1,1 @@
+-rw-r--r--  1 scorpion4ek  staff  209 14 дек.  15:10 myapp-1.0.0.tar.gz
